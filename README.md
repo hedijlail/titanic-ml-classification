@@ -129,6 +129,13 @@ The application will be available locally at:
 http://localhost:8501
 ```
 
+🚀 Try the application online:
+
+👉 Titanic Survival Predictor
+https://titanic-ml-classification-ugfd8avhlazep2a6wrozmp.streamlit.app/
+
+The application is deployed using Streamlit Community Cloud.
+
 ## 💾 Model Saving
 
 The trained model and preprocessing pipeline are saved using `joblib`.
